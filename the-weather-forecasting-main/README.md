@@ -1,59 +1,42 @@
-![Application screenshot](./public/screenshot.png)
+# 🌤 Weather Forecasting App
 
-<br/>
-<br/>
+A simple and responsive **Weather Forecasting App** built with **React** and powered by the **Open-Meteo API**.  
+Users can search for cities, view the **current weather**, and check a **7-day forecast** with a clean glassmorphism UI.
 
-With [The Weather Forecasting](https://the-weather-forecasting.netlify.app) user can search locations by city name and observe the weather for the next 5-6 days and 3 hour interval.
-<br />
-The app is developed using React.js and material-UI.
+---
 
-<br/>
+## 🚀 Features
+- 🌍 Search for cities worldwide  
+- 📍 Dropdown city suggestions  
+- 🌡 Real-time current weather (temperature, wind speed)  
+- 📅 7-day forecast (max/min temperature, windspeed, precipitation)  
+- 💎 Modern responsive UI with glassmorphism effect  
+- ⚡ Built using React + Fetch API
 
-## 💻 Live Demo:
+---
 
-https://the-weather-forecasting.netlify.app
+## 🛠️ Tech Stack
+- **Frontend**: React (Hooks, Functional Components)  
+- **API**: [Open-Meteo Weather API](https://open-meteo.com/) & Geocoding API  
+- **Styling**: CSS (Glassmorphism + Responsive Design)
 
-<br/>
+---
 
-## ✨ Getting Started
+## 📸 Screenshots
+### 🔎 City Search
+![City Search](screenshots/search.png)
 
-- Make sure you already have `Node.js` and `npm` installed in your system.
-- You need an API key from [OpenWeatherMap](https://openweathermap.org/). After creating an account, [grab your key](https://home.openweathermap.org/api_keys).
-- Then, under the `src` directory, go to `api/OpenWeatherService` and replace `WEATHER_API_KEY` with your OpenWeatherMap API Key.
-  - **`api/OpenWeatherService.js`**: It contains the code related to the back-end of the application.
+### 🌡 Current Weather
+![Weather](screenshots/weather.png)
 
-<br/>
+### 📅 7-Day Forecast
+![Forecast](screenshots/forecast.png)
 
-## ⚡ Install
+---
 
-- Clone the repository:
+## ⚙️ Installation & Setup
 
-```bash
-git clone https://github.com/Amin-Awinti/the-weather-forecasting.git
-
-```
-
-- Install the packages using the command `npm install`
-
-<br/>
-
-## 📙 Used libraries
-
-- `react-js`
-- `material-ui`
-
-Check `packages.json` for details
-
-<br/>
-
-## 📄 Todos
-
-- [ ] Styled-components
-- [ ] Convert the entire project to TypeScript
-- [ ] Unit Testing
-- [ ] On launch, find user location weather by utilizing GeolocationAPI/GEOCODING
-- [ ] Celcius/Fahrenheit conversion
-- [ ] Dark/Light Mode
-
-<br/>
-Thank You ☺
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/your-username/weather-app.git
+   cd weather-app
